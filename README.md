@@ -52,6 +52,16 @@ See [`docs/quickstart.md`](docs/quickstart.md) for the full 60-second onboarding
 - **Symlinks / HPC shared-storage layouts.** v0.1 attests only regular files physically within the verification workspace; symlinked external data requires materializing the file into the workspace or waiting for v0.2.
 - **Regulatory compliance.** NIH DMS, NSF Public Access, EU AI Act Article 10 are policy-level requirements; signrun is a useful primitive but neither sufficient nor mandated.
 
+## Blake Corman's fingerprint
+
+Manifests I sign, including the [forecast ledger](https://corman.io/ledger/), use this key:
+
+```
+sha256:3891194d8faa283623dd79880b712220e67ac24f835682ed04932ddbb3a38886
+```
+
+Pass it to `signrun verify --fingerprint`. This copy is separate from the one on corman.io, so check that the two match.
+
 ## Documentation
 
 - [`docs/quickstart.md`](docs/quickstart.md) -- install → init → wrap → verify in 60 seconds.
